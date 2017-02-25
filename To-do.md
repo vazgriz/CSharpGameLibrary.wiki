@@ -23,20 +23,20 @@
 - [X] vkFreeMemory
 - [X] vkMapMemory
 - [X] vkUnmapMemory
-- [ ] vkFlushMappedMemoryRanges
-- [ ] vkInvalidateMappedMemoryRanges
-- [ ] vkGetDeviceMemoryCommitment
+- [X] vkFlushMappedMemoryRanges
+- [X] vkInvalidateMappedMemoryRanges
+- [X] vkGetDeviceMemoryCommitment
 - [X] vkGetBufferMemoryRequirements
 - [X] vkBindBufferMemory
 - [X] vkGetImageMemoryRequirements
 - [X] vkBindImageMemory
-- [ ] vkGetImageSparseMemoryRequirements
-- [ ] vkGetPhysicalDeviceSparseImageFormatProperties
+- [X] vkGetImageSparseMemoryRequirements
+- [X] vkGetPhysicalDeviceSparseImageFormatProperties
 - [ ] vkQueueBindSparse
 - [X] vkCreateFence
 - [X] vkDestroyFence
 - [X] vkResetFences
-- [ ] vkGetFenceStatus
+- [X] vkGetFenceStatus
 - [X] vkWaitForFences
 - [X] vkCreateSemaphore
 - [X] vkDestroySemaphore
@@ -50,8 +50,8 @@
 - [ ] vkGetQueryPoolResults
 - [X] vkCreateBuffer
 - [X] vkDestroyBuffer
-- [ ] vkCreateBufferView
-- [ ] vkDestroyBufferView
+- [X] vkCreateBufferView
+- [X] vkDestroyBufferView
 - [X] vkCreateImage
 - [X] vkDestroyImage
 - [ ] vkGetImageSubresourceLayout
