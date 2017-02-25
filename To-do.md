@@ -1,158 +1,77 @@
-- [X] vkCreateInstance
-- [X] vkDestroyInstance
-- [X] vkEnumeratePhysicalDevices
-- [X] vkGetDeviceProcAddr
-- [X] vkGetInstanceProcAddr
-- [X] vkGetPhysicalDeviceProperties
-- [X] vkGetPhysicalDeviceQueueFamilyProperties
-- [X] vkGetPhysicalDeviceMemoryProperties
-- [X] vkGetPhysicalDeviceFeatures
-- [X] vkGetPhysicalDeviceFormatProperties
-- [X] vkGetPhysicalDeviceImageFormatProperties
-- [X] vkCreateDevice
-- [X] vkDestroyDevice
-- [X] vkEnumerateInstanceLayerProperties
-- [X] vkEnumerateInstanceExtensionProperties
-- [X] vkEnumerateDeviceLayerProperties
-- [X] vkEnumerateDeviceExtensionProperties
-- [X] vkGetDeviceQueue
-- [X] vkQueueSubmit
-- [X] vkQueueWaitIdle
-- [X] vkDeviceWaitIdle
-- [X] vkAllocateMemory
-- [X] vkFreeMemory
-- [X] vkMapMemory
-- [X] vkUnmapMemory
-- [X] vkFlushMappedMemoryRanges
-- [X] vkInvalidateMappedMemoryRanges
-- [X] vkGetDeviceMemoryCommitment
-- [X] vkGetBufferMemoryRequirements
-- [X] vkBindBufferMemory
-- [X] vkGetImageMemoryRequirements
-- [X] vkBindImageMemory
-- [X] vkGetImageSparseMemoryRequirements
-- [X] vkGetPhysicalDeviceSparseImageFormatProperties
-- [ ] vkQueueBindSparse
-- [X] vkCreateFence
-- [X] vkDestroyFence
-- [X] vkResetFences
-- [X] vkGetFenceStatus
-- [X] vkWaitForFences
-- [X] vkCreateSemaphore
-- [X] vkDestroySemaphore
-- [X] vkCreateEvent
-- [X] vkDestroyEvent
-- [X] vkGetEventStatus
-- [X] vkSetEvent
-- [X] vkResetEvent
-- [ ] vkCreateQueryPool
-- [ ] vkDestroyQueryPool
-- [ ] vkGetQueryPoolResults
-- [X] vkCreateBuffer
-- [X] vkDestroyBuffer
-- [X] vkCreateBufferView
-- [X] vkDestroyBufferView
-- [X] vkCreateImage
-- [X] vkDestroyImage
-- [ ] vkGetImageSubresourceLayout
-- [X] vkCreateImageView
-- [X] vkDestroyImageView
-- [X] vkCreateShaderModule
-- [X] vkDestroyShaderModule
-- [X] vkCreatePipelineCache
-- [X] vkDestroyPipelineCache
-- [ ] vkGetPipelineCacheData
-- [ ] vkMergePipelineCaches
-- [X] vkCreateGraphicsPipelines
-- [ ] vkCreateComputePipelines
-- [X] vkDestroyPipeline
-- [X] vkCreatePipelineLayout
-- [X] vkDestroyPipelineLayout
-- [X] vkCreateSampler
-- [X] vkDestroySampler
-- [X] vkCreateDescriptorSetLayout
-- [X] vkDestroyDescriptorSetLayout
-- [X] vkCreateDescriptorPool
-- [X] vkDestroyDescriptorPool
-- [ ] vkResetDescriptorPool
-- [X] vkAllocateDescriptorSets
-- [X] vkFreeDescriptorSets
-- [X] vkUpdateDescriptorSets
-- [X] vkCreateFramebuffer
-- [X] vkDestroyFramebuffer
-- [X] vkCreateRenderPass
-- [X] vkDestroyRenderPass
-- [ ] vkGetRenderAreaGranularity
-- [X] vkCreateCommandPool
-- [X] vkDestroyCommandPool
-- [ ] vkResetCommandPool
-- [X] vkAllocateCommandBuffers
-- [X] vkFreeCommandBuffers
-- [X] vkBeginCommandBuffer
-- [X] vkEndCommandBuffer
-- [X] vkResetCommandBuffer
-- [X] vkCmdBindPipeline
-- [ ] vkCmdSetViewport
-- [ ] vkCmdSetScissor
-- [ ] vkCmdSetLineWidth
-- [ ] vkCmdSetDepthBias
-- [ ] vkCmdSetBlendConstants
-- [ ] vkCmdSetDepthBounds
-- [ ] vkCmdSetStencilCompareMask
-- [ ] vkCmdSetStencilWriteMask
-- [ ] vkCmdSetStencilReference
-- [X] vkCmdBindDescriptorSets
-- [X] vkCmdBindIndexBuffer
-- [X] vkCmdBindVertexBuffers
-- [X] vkCmdDraw
-- [X] vkCmdDrawIndexed
-- [ ] vkCmdDrawIndirect
-- [ ] vkCmdDrawIndexedIndirect
-- [ ] vkCmdDispatch
-- [ ] vkCmdDispatchIndirect
-- [X] vkCmdCopyBuffer
-- [X] vkCmdCopyImage
-- [ ] vkCmdBlitImage
-- [ ] vkCmdCopyBufferToImage
-- [ ] vkCmdCopyImageToBuffer
-- [ ] vkCmdUpdateBuffer
-- [ ] vkCmdFillBuffer
-- [X] vkCmdClearColorImage
-- [ ] vkCmdClearDepthStencilImage
-- [ ] vkCmdClearAttachments
-- [ ] vkCmdResolveImage
-- [X] vkCmdSetEvent
-- [X] vkCmdResetEvent
-- [X] vkCmdWaitEvents
-- [X] vkCmdPipelineBarrier
-- [ ] vkCmdBeginQuery
-- [ ] vkCmdEndQuery
-- [ ] vkCmdResetQueryPool
-- [ ] vkCmdWriteTimestamp
-- [ ] vkCmdCopyQueryPoolResults
-- [ ] vkCmdPushConstants
-- [X] vkCmdBeginRenderPass
-- [X] vkCmdNextSubpass
-- [X] vkCmdEndRenderPass
-- [X] vkCmdExecuteCommands
-- [ ] vkGetPhysicalDeviceDisplayPropertiesKHR
-- [ ] vkGetPhysicalDeviceDisplayPlanePropertiesKHR
-- [ ] vkGetDisplayPlaneSupportedDisplaysKHR
-- [ ] vkGetDisplayModePropertiesKHR
-- [ ] vkCreateDisplayModeKHR
-- [ ] vkGetDisplayPlaneCapabilitiesKHR
-- [ ] vkCreateDisplayPlaneSurfaceKHR
-- [ ] vkCreateSharedSwapchainsKHR
-- [X] vkDestroySurfaceKHR
-- [X] vkGetPhysicalDeviceSurfaceSupportKHR
-- [X] vkGetPhysicalDeviceSurfaceCapabilitiesKHR
-- [X] vkGetPhysicalDeviceSurfaceFormatsKHR
-- [X] vkGetPhysicalDeviceSurfacePresentModesKHR
-- [X] vkCreateSwapchainKHR
-- [X] vkDestroySwapchainKHR
-- [X] vkGetSwapchainImagesKHR
-- [X] vkAcquireNextImageKHR
-- [X] vkQueuePresentKHR
-- [ ] vkCreateDebugReportCallbackEXT
-- [ ] vkDestroyDebugReportCallbackEXT
-- [ ] vkDebugReportMessageEXT
+- vkQueueBindSparse
+  
+  
+- vkCreateQueryPool
+- vkDestroyQueryPool
+- vkGetQueryPoolResults
+  
+  
+- vkGetImageSubresourceLayout
+  
+  
+- vkGetPipelineCacheData
+- vkMergePipelineCaches
+  
+  
+- vkCreateComputePipelines
+  
+  
+- vkResetDescriptorPool
+  
+  
+- vkGetRenderAreaGranularity
+  
+  
+- vkResetCommandPool
+  
+  
+- vkCmdSetViewport
+- vkCmdSetScissor
+- vkCmdSetLineWidth
+- vkCmdSetDepthBias
+- vkCmdSetBlendConstants
+- vkCmdSetDepthBounds
+- vkCmdSetStencilCompareMask
+- vkCmdSetStencilWriteMask
+- vkCmdSetStencilReference
+  
+  
+- vkCmdDrawIndirect
+- vkCmdDrawIndexedIndirect
+- vkCmdDispatch
+- vkCmdDispatchIndirect
+  
+  
+- vkCmdBlitImage
+- vkCmdCopyBufferToImage
+- vkCmdCopyImageToBuffer
+- vkCmdUpdateBuffer
+- vkCmdFillBuffer
+  
+  
+- vkCmdClearDepthStencilImage
+- vkCmdClearAttachments
+- vkCmdResolveImage
+  
+  
+- vkCmdBeginQuery
+- vkCmdEndQuery
+- vkCmdResetQueryPool
+- vkCmdWriteTimestamp
+- vkCmdCopyQueryPoolResults
+- vkCmdPushConstants
+  
+  
+- vkGetPhysicalDeviceDisplayPropertiesKHR
+- vkGetPhysicalDeviceDisplayPlanePropertiesKHR
+- vkGetDisplayPlaneSupportedDisplaysKHR
+- vkGetDisplayModePropertiesKHR
+- vkCreateDisplayModeKHR
+- vkGetDisplayPlaneCapabilitiesKHR
+- vkCreateDisplayPlaneSurfaceKHR
+- vkCreateSharedSwapchainsKHR
+  
+  
+- vkCreateDebugReportCallbackEXT
+- vkDestroyDebugReportCallbackEXT
+- vkDebugReportMessageEXT
