@@ -2,8 +2,6 @@
 - vkCreateQueryPool
 - vkDestroyQueryPool
 - vkGetQueryPoolResults
-- vkGetPipelineCacheData
-- vkMergePipelineCaches
 - vkCreateComputePipelines
 - vkGetRenderAreaGranularity
 - vkCmdSetViewport
