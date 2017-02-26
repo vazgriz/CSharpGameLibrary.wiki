@@ -35,7 +35,6 @@
 - vkCmdResetQueryPool
 - vkCmdWriteTimestamp
 - vkCmdCopyQueryPoolResults
-- vkCmdPushConstants
 - vkGetPhysicalDeviceDisplayPropertiesKHR
 - vkGetPhysicalDeviceDisplayPlanePropertiesKHR
 - vkGetDisplayPlaneSupportedDisplaysKHR
