@@ -8,8 +8,6 @@
 - vkCmdBlitImage
 - vkCmdCopyBufferToImage
 - vkCmdCopyImageToBuffer
-- vkCmdUpdateBuffer
-- vkCmdFillBuffer
 - vkCmdClearDepthStencilImage
 - vkCmdClearAttachments
 - vkCmdResolveImage
