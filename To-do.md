@@ -3,7 +3,6 @@
 - vkDestroyQueryPool
 - vkGetQueryPoolResults
 - vkCreateComputePipelines
-- vkGetRenderAreaGranularity
 - vkCmdDispatch
 - vkCmdDispatchIndirect
 - vkCmdBlitImage
