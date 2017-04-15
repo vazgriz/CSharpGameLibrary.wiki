@@ -1,7 +1,4 @@
 - vkQueueBindSparse
-- vkCreateQueryPool
-- vkDestroyQueryPool
-- vkGetQueryPoolResults
 - vkCreateComputePipelines
 - vkCmdDispatch
 - vkCmdDispatchIndirect
