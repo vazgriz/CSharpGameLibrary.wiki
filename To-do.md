@@ -1,7 +1,4 @@
 - vkQueueBindSparse
-- vkCreateComputePipelines
-- vkCmdDispatch
-- vkCmdDispatchIndirect
 - vkCreateDebugReportCallbackEXT
 - vkDestroyDebugReportCallbackEXT
 - vkDebugReportMessageEXT
