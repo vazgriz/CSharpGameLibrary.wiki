@@ -1,4 +1,3 @@
-- vkQueueBindSparse
 - vkCreateDebugReportCallbackEXT
 - vkDestroyDebugReportCallbackEXT
 - vkDebugReportMessageEXT
